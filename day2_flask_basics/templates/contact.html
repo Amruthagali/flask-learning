@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>contact| day2 flask</title>
+        <link rel = "stylesheet" href = "{{ url_for('static', filename = 'style.css')}}">
+
+    </head>
+    <body>
+        <div class="container">
+        <h1> contact Me</h1>
+        <p>Name: {{ details.name }}</p>
+        <p>Email: {{ details.email }}</p>
+        <a href = '/' class="btn">Back to home</a>
+        {% if available %}
+            <p>Available for projects</p>
+        {% else %}
+            <p>not available for projects</p>
+        {% endif %}
+        </div>
+    </body>
+</html>

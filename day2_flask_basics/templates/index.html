@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>HOME| Flask day 2</title>
+         <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> 
+    </head>
+    <body>
+        <div class="container">
+            <h1> WELCOME, {{ user.name }}</h1>
+            <p> you're a {{ user.role }}</p>
+            <a href="/profile" class="btn">View My Skills</a>.
+            <a href="/contact" class="btn">view contact</a>
+        </div>
+    </body>
+</html>
